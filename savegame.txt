@@ -1,0 +1,6 @@
+level=2
+health=61
+food=0
+rats=0
+volume=3
+muted=true
